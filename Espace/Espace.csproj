@@ -1,0 +1,1002 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{AB1B857E-F4F5-4B66-8B46-F86EDA4FF4C6}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Espace</RootNamespace>
+    <AssemblyName>Espace</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Espace_dbDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet10.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet11.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet11.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet12.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet12.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet13.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet13.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet14.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet14.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet15.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet15.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet16.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet16.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet17.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet17.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet18.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet18.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet19.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet19.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet20.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet20.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet21.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet21.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet22.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet22.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet23.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet23.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet24.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet24.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet25.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet25.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet26.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet26.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet27.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet27.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet28.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet28.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet29.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet29.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet30.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet30.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet31.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet31.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet32.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet32.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet33.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet33.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet34.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet34.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet35.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet35.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet36.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet36.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet37.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet37.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet38.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet38.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet39.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet39.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet40.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet40.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet41.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet41.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet42.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet42.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet43.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet43.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet44.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet44.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet45.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet45.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet46.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet46.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet47.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet47.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet6.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet6.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet7.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet7.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet8.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet8.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Espace_dbDataSet9.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Espace_dbDataSet9.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form10.Designer.cs">
+      <DependentUpon>Form10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form11.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form11.Designer.cs">
+      <DependentUpon>Form11.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form12.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form12.Designer.cs">
+      <DependentUpon>Form12.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form13.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form13.Designer.cs">
+      <DependentUpon>Form13.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form14.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form14.Designer.cs">
+      <DependentUpon>Form14.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form3.Designer.cs">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form4.Designer.cs">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form5.Designer.cs">
+      <DependentUpon>Form5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form6.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form6.Designer.cs">
+      <DependentUpon>Form6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form7.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form7.Designer.cs">
+      <DependentUpon>Form7.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form8.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form8.Designer.cs">
+      <DependentUpon>Form8.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form9.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form9.Designer.cs">
+      <DependentUpon>Form9.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form10.resx">
+      <DependentUpon>Form10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form11.resx">
+      <DependentUpon>Form11.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form12.resx">
+      <DependentUpon>Form12.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form13.resx">
+      <DependentUpon>Form13.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form14.resx">
+      <DependentUpon>Form14.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form3.resx">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form4.resx">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form5.resx">
+      <DependentUpon>Form5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form6.resx">
+      <DependentUpon>Form6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form7.resx">
+      <DependentUpon>Form7.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form8.resx">
+      <DependentUpon>Form8.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form9.resx">
+      <DependentUpon>Form9.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Espace_dbDataSet.xsc">
+      <DependentUpon>Espace_dbDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet.xss">
+      <DependentUpon>Espace_dbDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet1.xsc">
+      <DependentUpon>Espace_dbDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet1.xss">
+      <DependentUpon>Espace_dbDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet10.xsc">
+      <DependentUpon>Espace_dbDataSet10.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet10.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet10.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet10.xss">
+      <DependentUpon>Espace_dbDataSet10.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet11.xsc">
+      <DependentUpon>Espace_dbDataSet11.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet11.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet11.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet11.xss">
+      <DependentUpon>Espace_dbDataSet11.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet12.xsc">
+      <DependentUpon>Espace_dbDataSet12.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet12.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet12.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet12.xss">
+      <DependentUpon>Espace_dbDataSet12.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet13.xsc">
+      <DependentUpon>Espace_dbDataSet13.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet13.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet13.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet13.xss">
+      <DependentUpon>Espace_dbDataSet13.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet14.xsc">
+      <DependentUpon>Espace_dbDataSet14.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet14.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet14.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet14.xss">
+      <DependentUpon>Espace_dbDataSet14.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet15.xsc">
+      <DependentUpon>Espace_dbDataSet15.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet15.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet15.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet15.xss">
+      <DependentUpon>Espace_dbDataSet15.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet16.xsc">
+      <DependentUpon>Espace_dbDataSet16.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet16.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet16.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet16.xss">
+      <DependentUpon>Espace_dbDataSet16.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet17.xsc">
+      <DependentUpon>Espace_dbDataSet17.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet17.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet17.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet17.xss">
+      <DependentUpon>Espace_dbDataSet17.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet18.xsc">
+      <DependentUpon>Espace_dbDataSet18.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet18.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet18.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet18.xss">
+      <DependentUpon>Espace_dbDataSet18.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet19.xsc">
+      <DependentUpon>Espace_dbDataSet19.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet19.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet19.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet19.xss">
+      <DependentUpon>Espace_dbDataSet19.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet2.xsc">
+      <DependentUpon>Espace_dbDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet2.xss">
+      <DependentUpon>Espace_dbDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet20.xsc">
+      <DependentUpon>Espace_dbDataSet20.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet20.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet20.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet20.xss">
+      <DependentUpon>Espace_dbDataSet20.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet21.xsc">
+      <DependentUpon>Espace_dbDataSet21.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet21.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet21.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet21.xss">
+      <DependentUpon>Espace_dbDataSet21.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet22.xsc">
+      <DependentUpon>Espace_dbDataSet22.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet22.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet22.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet22.xss">
+      <DependentUpon>Espace_dbDataSet22.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet23.xsc">
+      <DependentUpon>Espace_dbDataSet23.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet23.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet23.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet23.xss">
+      <DependentUpon>Espace_dbDataSet23.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet24.xsc">
+      <DependentUpon>Espace_dbDataSet24.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet24.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet24.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet24.xss">
+      <DependentUpon>Espace_dbDataSet24.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet25.xsc">
+      <DependentUpon>Espace_dbDataSet25.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet25.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet25.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet25.xss">
+      <DependentUpon>Espace_dbDataSet25.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet26.xsc">
+      <DependentUpon>Espace_dbDataSet26.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet26.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet26.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet26.xss">
+      <DependentUpon>Espace_dbDataSet26.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet27.xsc">
+      <DependentUpon>Espace_dbDataSet27.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet27.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet27.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet27.xss">
+      <DependentUpon>Espace_dbDataSet27.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet28.xsc">
+      <DependentUpon>Espace_dbDataSet28.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet28.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet28.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet28.xss">
+      <DependentUpon>Espace_dbDataSet28.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet29.xsc">
+      <DependentUpon>Espace_dbDataSet29.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet29.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet29.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet29.xss">
+      <DependentUpon>Espace_dbDataSet29.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet3.xsc">
+      <DependentUpon>Espace_dbDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet3.xss">
+      <DependentUpon>Espace_dbDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet30.xsc">
+      <DependentUpon>Espace_dbDataSet30.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet30.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet30.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet30.xss">
+      <DependentUpon>Espace_dbDataSet30.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet31.xsc">
+      <DependentUpon>Espace_dbDataSet31.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet31.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet31.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet31.xss">
+      <DependentUpon>Espace_dbDataSet31.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet32.xsc">
+      <DependentUpon>Espace_dbDataSet32.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet32.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet32.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet32.xss">
+      <DependentUpon>Espace_dbDataSet32.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet33.xsc">
+      <DependentUpon>Espace_dbDataSet33.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet33.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet33.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet33.xss">
+      <DependentUpon>Espace_dbDataSet33.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet34.xsc">
+      <DependentUpon>Espace_dbDataSet34.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet34.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet34.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet34.xss">
+      <DependentUpon>Espace_dbDataSet34.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet35.xsc">
+      <DependentUpon>Espace_dbDataSet35.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet35.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet35.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet35.xss">
+      <DependentUpon>Espace_dbDataSet35.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet36.xsc">
+      <DependentUpon>Espace_dbDataSet36.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet36.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet36.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet36.xss">
+      <DependentUpon>Espace_dbDataSet36.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet37.xsc">
+      <DependentUpon>Espace_dbDataSet37.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet37.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet37.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet37.xss">
+      <DependentUpon>Espace_dbDataSet37.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet38.xsc">
+      <DependentUpon>Espace_dbDataSet38.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet38.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet38.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet38.xss">
+      <DependentUpon>Espace_dbDataSet38.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet39.xsc">
+      <DependentUpon>Espace_dbDataSet39.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet39.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet39.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet39.xss">
+      <DependentUpon>Espace_dbDataSet39.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet4.xsc">
+      <DependentUpon>Espace_dbDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet4.xss">
+      <DependentUpon>Espace_dbDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet40.xsc">
+      <DependentUpon>Espace_dbDataSet40.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet40.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet40.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet40.xss">
+      <DependentUpon>Espace_dbDataSet40.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet41.xsc">
+      <DependentUpon>Espace_dbDataSet41.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet41.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet41.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet41.xss">
+      <DependentUpon>Espace_dbDataSet41.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet42.xsc">
+      <DependentUpon>Espace_dbDataSet42.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet42.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet42.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet42.xss">
+      <DependentUpon>Espace_dbDataSet42.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet43.xsc">
+      <DependentUpon>Espace_dbDataSet43.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet43.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet43.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet43.xss">
+      <DependentUpon>Espace_dbDataSet43.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet44.xsc">
+      <DependentUpon>Espace_dbDataSet44.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet44.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet44.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet44.xss">
+      <DependentUpon>Espace_dbDataSet44.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet45.xsc">
+      <DependentUpon>Espace_dbDataSet45.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet45.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet45.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet45.xss">
+      <DependentUpon>Espace_dbDataSet45.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet46.xsc">
+      <DependentUpon>Espace_dbDataSet46.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet46.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet46.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet46.xss">
+      <DependentUpon>Espace_dbDataSet46.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet47.xsc">
+      <DependentUpon>Espace_dbDataSet47.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet47.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet47.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet47.xss">
+      <DependentUpon>Espace_dbDataSet47.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet5.xsc">
+      <DependentUpon>Espace_dbDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet5.xss">
+      <DependentUpon>Espace_dbDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet6.xsc">
+      <DependentUpon>Espace_dbDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet6.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet6.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet6.xss">
+      <DependentUpon>Espace_dbDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet7.xsc">
+      <DependentUpon>Espace_dbDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet7.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet7.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet7.xss">
+      <DependentUpon>Espace_dbDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet8.xsc">
+      <DependentUpon>Espace_dbDataSet8.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet8.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet8.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet8.xss">
+      <DependentUpon>Espace_dbDataSet8.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet9.xsc">
+      <DependentUpon>Espace_dbDataSet9.xsd</DependentUpon>
+    </None>
+    <None Include="Espace_dbDataSet9.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Espace_dbDataSet9.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Espace_dbDataSet9.xss">
+      <DependentUpon>Espace_dbDataSet9.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\spaceship-5570682.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1144760.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\93592.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1d95fd7a-59d5-414c-96c8-b3c0bce00b44.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ca92c261-a5e3-487f-a788-733986f12fd3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\space-nebula-stars-universe-wallpaper-preview.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\space-nebula-stars-universe-wallpaper-preview1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\339-3396821_png-file-svg-downloa-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2729269-200.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3f0eb80e-6f9b-426c-8712-1c812711627f.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\backbutton-removebg-preview.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
